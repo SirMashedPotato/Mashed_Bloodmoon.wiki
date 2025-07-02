@@ -3,14 +3,14 @@
 ## Basic Def
 
 ```xml
-<Mashed_Bloodmoon.LycanthropeAbilityDef>
-    <defName>Mashed_Bloodmoon_AdrenalineRush</defName>
-    <label>adrenaline rush</label>
-    <description>Cause adrenaline to surge throughout the body, completely nullifying pain and staunching bleeding for a short duration.</description>
-    <abilityDef>Mashed_Bloodmoon_AdrenalineRush</abilityDef>
-    <purchaseHeartCost>25</purchaseHeartCost>
-    <backgroundTexPath>UI/Widgets/DesButBG</backgroundTexPath>
-</Mashed_Bloodmoon.LycanthropeAbilityDef>
+	<Mashed_Bloodmoon.LycanthropeAbilityDef>
+	    <defName>Mashed_Bloodmoon_AdrenalineRush</defName>
+	    <label>adrenaline rush</label>
+	    <description>Cause adrenaline to surge throughout the body, completely nullifying pain and staunching bleeding for a short duration.</description>
+	    <abilityDef>Mashed_Bloodmoon_AdrenalineRush</abilityDef>
+	    <purchaseHeartCost>25</purchaseHeartCost>
+	    <backgroundTexPath>UI/Widgets/DesButBG</backgroundTexPath>
+	</Mashed_Bloodmoon.LycanthropeAbilityDef>
 ```
 
 | Field | Explanation |
@@ -31,16 +31,16 @@
 In the following example, a lycanthrope must complete 10 beast hunts before they can purchase the ability.
 
 ```xml
-<Mashed_Bloodmoon.LycanthropeAbilityDef>
-    <defName>Mashed_Bloodmoon_HuntsmansBounty</defName>
-    <label>huntsman's bounty</label>
-    <description>Place a bounty on a target. Successfully killing the target in time will grant a gold reward based on the targets combat power.</description>
-    <abilityDef>Mashed_Bloodmoon_HuntsmansBounty</abilityDef>
-    <purchaseHeartCost>15</purchaseHeartCost>
-    <requirementWorkers>
-        <li Class="Mashed_Bloodmoon.RequirementWorker_BeastHuntCount">
-            <requiredCount>10</requiredCount>
-        </li>
-    </requirementWorkers>
-</Mashed_Bloodmoon.LycanthropeAbilityDef>
+	<Mashed_Bloodmoon.LycanthropeAbilityDef>
+	    <defName>Mashed_Bloodmoon_HuntsmansBounty</defName>
+	    <label>huntsman's bounty</label>
+	    <description>Place a bounty on a target. Successfully killing the target in time will grant a gold reward based on the targets combat power.</description>
+	    <abilityDef>Mashed_Bloodmoon_HuntsmansBounty</abilityDef>
+	    <purchaseHeartCost>15</purchaseHeartCost>
+	    <requirementWorkers>
+	        <li Class="Mashed_Bloodmoon.RequirementWorker_BeastHuntCount">
+	            <requiredCount>10</requiredCount>
+	        </li>
+	    </requirementWorkers>
+	</Mashed_Bloodmoon.LycanthropeAbilityDef>
 ```
