@@ -1,6 +1,4 @@
-# LycanthropeAbilityDef
-
-Used to create abilities that can only be used in beast form. These abilities are automatically added upon entering beast form, and removed upon leaving it.
+`LycanthropeAbilityDef` are used to create abilities that can only be used in beast form. These abilities are automatically added upon entering beast form, and removed upon leaving it.
 
 ## Basic Def
 
